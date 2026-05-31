@@ -1,0 +1,5 @@
+﻿lab_id,lab_name,category,equipment,has_fume_hood,capacity,safety_level,open_periods
+KSHS_CHEM_ADV,강원과학고 화학분석실,화학/환경화학,"SEM;FT-IR;UV-vis 분광광도계;NMR;회전증발농축기;전자저울;자석교반기;후드",Y,18,3,"8;9;10;11"
+KSHS_BIO_ADV,강원과학고 생명분자실험실,생명과학/분자생물,"PCR;전기영동;동결건조기;형광현미경;마이크로피펫;원심분리기;멸균기",Y,18,2,"8;9;10;11"
+KSHS_PHYS_ADV,강원과학고 물리공학실험실,물리/공학,"레이저커팅기;열화상 카메라;뇌파 측정기;초고속 카메라;서버 컴퓨터",N,16,2,"8;9;10;11"
+KSHS_EARTH_ADV,강원과학고 지구천문관측실,지구과학/천문,"편광현미경;연구용 망원경;돕소니안;CPC;행성캠;Refracting Telescope",N,14,1,"8;9;10;11;12;13"
